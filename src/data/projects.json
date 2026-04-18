@@ -1,0 +1,34 @@
+[
+  {
+    "slug": "aurora-editorial",
+    "name": "Aurora Editorial",
+    "date": "2025-03",
+    "description": "A print and digital editorial series exploring light, rhythm, and negative space. Dummy copy for layout and typography exploration.",
+    "thumbnail": "/images/projects/aurora.svg",
+    "collection": "Editorial"
+  },
+  {
+    "slug": "meridian-brand",
+    "name": "Meridian Brand System",
+    "date": "2024-11",
+    "description": "Identity guidelines, color, and type scale for a fictional climate-tech startup. Placeholder content to exercise the case study template.",
+    "thumbnail": "/images/projects/meridian.svg",
+    "collection": "Brand"
+  },
+  {
+    "slug": "studio-habitat",
+    "name": "Studio Habitat",
+    "date": "2024-06",
+    "description": "Spatial study and wayfinding concepts for a small gallery. Dummy narrative and image captions for the portfolio grid.",
+    "thumbnail": "/images/projects/habitat.svg",
+    "collection": "Spatial"
+  },
+  {
+    "slug": "echo-web",
+    "name": "Echo Web Experience",
+    "date": "2024-02",
+    "description": "Interactive landing page prototype with scroll-driven storytelling. Filler text and assets until final content is ready.",
+    "thumbnail": "/images/projects/echo.svg",
+    "collection": "Digital"
+  }
+]
