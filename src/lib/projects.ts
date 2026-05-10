@@ -48,9 +48,3 @@ export function getAdjacentPlates(slug: string): { prev: Plate; next: Plate } | 
   const next = ordered[(idx + 1) % ordered.length];
   return { prev, next };
 }
-
-// Legacy alias to keep older callers compiling until pages are migrated.
-// Remove after Task 14.
-export const getProjects = getPlates;
-export const getProjectBySlug = getPlateBySlug;
-export const getProjectSlugs = getPlateSlugs;

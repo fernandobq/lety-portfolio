@@ -36,7 +36,3 @@ export type Plate = {
   parallax: number;
   crops?: PlateCrop[];
 };
-
-// Legacy alias kept temporarily so any in-flight code that imports `Project`
-// continues to compile while pages migrate. Remove after Task 14.
-export type Project = Plate;
