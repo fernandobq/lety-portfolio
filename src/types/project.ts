@@ -1,8 +1,38 @@
-export type Project = {
+export type PlateLayout =
+  | "bleed"
+  | "pair-wide"
+  | "pair-narrow"
+  | "bleed-tall"
+  | "crops"
+  | "offset"
+  | "tail";
+
+export type PlateTitle = {
+  before?: string;
+  emphasis: string;
+  after?: string;
+};
+
+export type PlateCrop = {
+  ox: string;
+  oy: string;
+  scale: number;
+  caption: string;
+  parallax: number;
+};
+
+export type Plate = {
   slug: string;
-  name: string;
+  id: string;
+  number: string;
+  title: PlateTitle;
+  meta: string;
   date: string;
-  description: string;
+  notes: string[];
+  blurb?: string;
   thumbnail: string;
-  collection: string;
+  layout: PlateLayout;
+  rowGroup: number;
+  parallax: number;
+  crops?: PlateCrop[];
 };

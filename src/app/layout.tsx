@@ -1,36 +1,54 @@
 import type { Metadata } from "next";
-import { Geist, Geist_Mono } from "next/font/google";
+import { Cormorant_Garamond, Archivo, JetBrains_Mono } from "next/font/google";
 import "./globals.css";
+import { RevealRoot } from "@/components/motion/RevealRoot";
+import { SkipLink } from "@/components/layout/SkipLink";
 
-const geistSans = Geist({
-  variable: "--font-geist-sans",
+const cormorant = Cormorant_Garamond({
+  variable: "--font-cormorant",
   subsets: ["latin"],
+  weight: ["300", "400", "500", "600", "700"],
+  style: ["normal", "italic"],
+  display: "swap",
 });
 
-const geistMono = Geist_Mono({
-  variable: "--font-geist-mono",
+const archivo = Archivo({
+  variable: "--font-archivo",
   subsets: ["latin"],
+  weight: ["400", "500", "600", "700"],
+  display: "swap",
+});
+
+const jetbrains = JetBrains_Mono({
+  variable: "--font-jetbrains-mono",
+  subsets: ["latin"],
+  weight: ["400", "500"],
+  display: "swap",
 });
 
 export const metadata: Metadata = {
   title: {
-    default: "Lety — Portfolio",
-    template: "%s · Lety",
+    default: "Leticia Villaverde Sicairos — Background Painter",
+    template: "%s · Leticia Villaverde Sicairos",
   },
-  description: "Portfolio of Lety — work, about, and contact.",
+  description:
+    "Atmospheric environments and concept painting for animation, film, and games.",
 };
 
 export default function RootLayout({
   children,
-}: Readonly<{
-  children: React.ReactNode;
-}>) {
+}: Readonly<{ children: React.ReactNode }>) {
   return (
     <html
       lang="en"
-      className={`${geistSans.variable} ${geistMono.variable} h-full antialiased`}
+      data-paper="cream"
+      data-accent="rust"
+      className={`${cormorant.variable} ${archivo.variable} ${jetbrains.variable} h-full antialiased`}
     >
-      <body className="min-h-full flex flex-col">{children}</body>
+      <body className="min-h-full flex flex-col">
+        <SkipLink />
+        <RevealRoot>{children}</RevealRoot>
+      </body>
     </html>
   );
 }

@@ -1,16 +1,25 @@
 import type { ComponentPropsWithoutRef, ElementType, ReactNode } from "react";
 import { cn } from "@/lib/cn";
 
-type TextVariant = "body" | "muted" | "lead" | "eyebrow" | "small" | "caption";
+export type TextVariant =
+  | "eyebrow"
+  | "cap-num"
+  | "work-meta"
+  | "tagline"
+  | "blurb"
+  | "body"
+  | "colophon"
+  | "head-tag";
 
-const variantStyles: Record<TextVariant, string> = {
-  body: "text-base leading-relaxed text-zinc-700 dark:text-zinc-300",
-  muted: "text-base leading-relaxed text-zinc-600 dark:text-zinc-400",
-  lead: "text-lg leading-relaxed text-zinc-600 dark:text-zinc-400",
-  eyebrow:
-    "text-sm font-medium uppercase tracking-widest text-zinc-500 dark:text-zinc-500",
-  small: "text-sm text-zinc-600 dark:text-zinc-400",
-  caption: "text-xs text-zinc-500 dark:text-zinc-500",
+const variantClass: Record<TextVariant, string> = {
+  "eyebrow":   "label",
+  "cap-num":   "cap-num",
+  "work-meta": "work-meta",
+  "tagline":   "hero-tagline",
+  "blurb":     "work-blurb",
+  "body":      "spread-notes",
+  "colophon":  "col-line",
+  "head-tag":  "head-tag",
 };
 
 type TextProps<T extends ElementType = "p"> = {
@@ -27,9 +36,8 @@ export function Text<T extends ElementType = "p">({
   ...rest
 }: TextProps<T>) {
   const Tag = (as ?? "p") as ElementType;
-
   return (
-    <Tag className={cn(variantStyles[variant], className)} {...rest}>
+    <Tag className={cn(variantClass[variant], className)} {...rest}>
       {children}
     </Tag>
   );

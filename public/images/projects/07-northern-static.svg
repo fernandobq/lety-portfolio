@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1900" preserveAspectRatio="xMidYMid slice">
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0.000" stop-color="#2a3848"></stop>
+      <stop offset="0.333" stop-color="#465970"></stop>
+      <stop offset="0.667" stop-color="#7a8aa3"></stop>
+      <stop offset="1.000" stop-color="#aab8c8"></stop>
+    </linearGradient>
+    <filter id="paint" x="-5%" y="-5%" width="110%" height="110%">
+      <feTurbulence type="fractalNoise" baseFrequency="0.012" numOctaves="2" seed="22"></feTurbulence>
+      <feDisplacementMap in="SourceGraphic" scale="22"></feDisplacementMap>
+    </filter>
+    <filter id="paintHard">
+      <feTurbulence type="fractalNoise" baseFrequency="0.04" numOctaves="2" seed="27"></feTurbulence>
+      <feDisplacementMap in="SourceGraphic" scale="8"></feDisplacementMap>
+    </filter>
+    <filter id="grain" x="0" y="0" width="100%" height="100%">
+      <feTurbulence type="fractalNoise" baseFrequency="1.4" numOctaves="2" seed="2"></feTurbulence>
+      <feColorMatrix values="0 0 0 0 0   0 0 0 0 0   0 0 0 0 0   0 0 0 0.20 0"></feColorMatrix>
+      <feComposite in2="SourceGraphic" operator="in"></feComposite>
+    </filter>
+    <filter id="bloom" x="-50%" y="-50%" width="200%" height="200%">
+      <feGaussianBlur stdDeviation="40"></feGaussianBlur>
+    </filter>
+  </defs>
+  <rect width="1600" height="1900" fill="url(#sky)"></rect><rect x="0" y="985" width="1600" height="120" fill="#7a8aa3" opacity="0.4" filter="url(#paint)"></rect><rect x="0" y="1045" width="1600" height="855" fill="#d8dde4" filter="url(#paint)"></rect><rect x="0" y="1472.5" width="1600" height="855" fill="#aab2c0" opacity="0.6" filter="url(#paint)"></rect><ellipse cx="800" cy="1245" rx="14" ry="6" fill="#7a8294" opacity="0.5" filter="url(#paintHard)"></ellipse><ellipse cx="840" cy="1345" rx="14" ry="6" fill="#7a8294" opacity="0.5" filter="url(#paintHard)"></ellipse><ellipse cx="800" cy="1445" rx="14" ry="6" fill="#7a8294" opacity="0.5" filter="url(#paintHard)"></ellipse><ellipse cx="840" cy="1545" rx="14" ry="6" fill="#7a8294" opacity="0.5" filter="url(#paintHard)"></ellipse><ellipse cx="800" cy="1645" rx="14" ry="6" fill="#7a8294" opacity="0.5" filter="url(#paintHard)"></ellipse><ellipse cx="840" cy="1745" rx="14" ry="6" fill="#7a8294" opacity="0.5" filter="url(#paintHard)"></ellipse><path d="M 0 1900 L 0 1007 Q -30 977 0 997 Q 370 907 400 927 Q 770 967 800 987 Q 1170 897 1200 917 Q 1570 957 1600 977 L 1600 1007 L 1600 1900 Z" fill="#4a5566" opacity="0.75" filter="url(#paint)" style="filter:url(#paint) blur(4px)"></path><g filter="url(#paintHard)"><rect x="600" y="1100" width="320" height="220" fill="#2a2018"></rect><polygon points="580,1100 760,1020 940,1100" fill="#1a1208"></polygon><rect x="750" y="880" width="3" height="160" fill="#1a1208"></rect><circle cx="751" cy="875" r="6" fill="#ff5a3a"></circle></g><g opacity="0.55" filter="url(#bloom)"><path d="M 0 200 Q 400 80 800 220 Q 1200 360 1600 180 L 1600 320 Q 1200 460 800 320 Q 400 200 0 360 Z" fill="#7ad9a8"></path></g><g opacity="0.4" filter="url(#bloom)"><path d="M 0 300 Q 500 200 1000 320 Q 1300 380 1600 280 L 1600 420 Q 1300 520 1000 460 Q 500 320 0 460 Z" fill="#a8e8d0"></path></g><circle cx="760" cy="1240" r="80" fill="#ffd07a" opacity="0.9" filter="url(#bloom)"></circle><rect x="0" y="0" width="1600" height="1900" filter="url(#grain)" opacity="0.6"></rect>
+</svg>

@@ -1,34 +1,127 @@
 [
   {
-    "slug": "aurora-editorial",
-    "name": "Aurora Editorial",
-    "date": "2025-03",
-    "description": "A print and digital editorial series exploring light, rhythm, and negative space. Dummy copy for layout and typography exploration.",
-    "thumbnail": "/images/projects/aurora.svg",
-    "collection": "Editorial"
+    "slug": "the-last-coast",
+    "id": "02",
+    "number": "II",
+    "title": { "before": "", "emphasis": "The Last", "after": " Coast" },
+    "meta": "Feature film · matte painting · 2023 — Cradlewood Pictures",
+    "date": "2023",
+    "notes": [
+      "Painted for the closing sequence of {{The Last Coast}}, a story about a lighthouse keeper who refuses to leave. The brief was simple and impossible: make the audience feel the weight of an entire coastline at the moment the tide finally takes it.",
+      "I built the composition around a single moonlit streak so the eye reads water before it reads cliff. The cliff on the right is doing most of the emotional work — its silhouette echoes the keeper's posture in the previous shot, which the audience won't consciously catch but will feel.",
+      "Three weeks of plein-air sketching along the Oregon coast went into the colour study. Final plate: 12,000 × 7,500 px, rendered in Procreate over a digital under-painting."
+    ],
+    "thumbnail": "/images/projects/02-the-last-coast.svg",
+    "layout": "bleed",
+    "rowGroup": 1,
+    "parallax": 0.10
   },
   {
-    "slug": "meridian-brand",
-    "name": "Meridian Brand System",
+    "slug": "quiet-country",
+    "id": "06",
+    "number": "III",
+    "title": { "before": "Quiet ", "emphasis": "Country", "after": "" },
+    "meta": "Editorial series · 2025 — personal",
+    "date": "2025-04",
+    "notes": [
+      "The first of an ongoing series of pastoral plates, painted on Sunday mornings as a way to remember a grandmother who described the Bajío countryside the way other people describe weather.",
+      "I wanted the light to feel {{belonged-to}} — softened by haze, not staged. The far farmhouse is deliberately tiny; the painting is really about the field doing the work of remembering.",
+      "Series of nine. Three published in {{Folio}} magazine, Issue 14."
+    ],
+    "thumbnail": "/images/projects/06-quiet-country.svg",
+    "layout": "pair-wide",
+    "rowGroup": 2,
+    "parallax": 0.08
+  },
+  {
+    "slug": "hollow-light",
+    "id": "03",
+    "number": "IV",
+    "title": { "before": "", "emphasis": "Hollow", "after": " Light" },
+    "meta": "Game environment · concept · 2024 — Penumbra Studios",
+    "date": "2024-07",
+    "notes": [
+      "One of forty environment plates for an unannounced narrative game set in a city that runs on borrowed electricity. The brief asked for {{warm versus cold}} as a moral palette — gold for what is held, cyan for what is owed.",
+      "I painted six versions before settling on the one where the figure is barely there. The art directed itself toward absence; the rest of the team caught up later.",
+      "Six of the forty plates shipped as the game's pre-order key art."
+    ],
+    "thumbnail": "/images/projects/03-hollow-light.svg",
+    "layout": "pair-narrow",
+    "rowGroup": 2,
+    "parallax": 0.14
+  },
+  {
+    "slug": "saltwater-hymn",
+    "id": "04",
+    "number": "V",
+    "title": { "before": "Saltwater ", "emphasis": "Hymn", "after": "" },
+    "meta": "Personal series · 2025 — wetlands of the Marismas Nacionales",
+    "date": "2025-06",
+    "notes": [
+      "Twelve plates painted across two field trips to the Marismas Nacionales mangroves on the Pacific coast. Each piece is a study in three colours of dusk — the moment the marsh exhales and the herons go silent.",
+      "I wanted reeds to feel like a hymn — repeating, slightly off-key, never quite the same beat twice. The rule was: paint each cluster in under three minutes, no corrections.",
+      "Print edition of fifty, hand-numbered. Series ongoing."
+    ],
+    "thumbnail": "/images/projects/04-saltwater-hymn.svg",
+    "layout": "bleed-tall",
+    "rowGroup": 3,
+    "parallax": 0.12
+  },
+  {
+    "slug": "embers-above",
+    "id": "05",
+    "number": "VI",
+    "title": { "before": "", "emphasis": "Embers", "after": " Above" },
+    "meta": "Animated short · key environment · 2023 — Verano Animation",
+    "date": "2023-09",
+    "notes": [
+      "Key environment plate for the climax of {{Embers Above}}, a 9-minute animated short about a girl who carries her grandfather's last fire across a canyon. The brief was twenty-six words long and ended with: {{make it warm enough to walk into.}}",
+      "Painted in three layers — cold rock, warm rim, hot core — each on its own value scale so the colourist could pull them apart in the final grade.",
+      "Short premiered at Annecy 2024, won the Cristal for Graduation Film."
+    ],
+    "thumbnail": "/images/projects/05-embers-above.svg",
+    "layout": "crops",
+    "rowGroup": 4,
+    "parallax": 0.10,
+    "crops": [
+      { "ox": "-10%", "oy": "-30%", "scale": 1.4, "caption": "i. canyon mouth", "parallax": 0.06 },
+      { "ox": "-30%", "oy": "-50%", "scale": 1.9, "caption": "ii. inner fire", "parallax": 0.10 },
+      { "ox": "-55%", "oy": "-30%", "scale": 1.6, "caption": "iii. embers, drifting", "parallax": 0.14 }
+    ]
+  },
+  {
+    "slug": "northern-static",
+    "id": "07",
+    "number": "VII",
+    "title": { "before": "Northern ", "emphasis": "Static", "after": "" },
+    "meta": "Game concept · 2024 — Halflight Games",
     "date": "2024-11",
-    "description": "Identity guidelines, color, and type scale for a fictional climate-tech startup. Placeholder content to exercise the case study template.",
-    "thumbnail": "/images/projects/meridian.svg",
-    "collection": "Brand"
+    "notes": [
+      "One of three approved environment concepts for an arctic survival horror that moves slowly on purpose. The art direction asked for {{quiet menace}} — nothing chasing you, just the world being slightly wrong.",
+      "I painted the aurora as one long brushstroke and then erased eighty percent of it. The trick is that the green has to feel {{wet}}, not glowing.",
+      "Game in development; full reveal at PAX East 2026."
+    ],
+    "blurb": "Concept for a research station the player reaches in the third act, when the aurora has been on for sixteen days and no one knows why. The single warm window is the entire emotional brief.",
+    "thumbnail": "/images/projects/07-northern-static.svg",
+    "layout": "offset",
+    "rowGroup": 5,
+    "parallax": 0.16
   },
   {
-    "slug": "studio-habitat",
-    "name": "Studio Habitat",
-    "date": "2024-06",
-    "description": "Spatial study and wayfinding concepts for a small gallery. Dummy narrative and image captions for the portfolio grid.",
-    "thumbnail": "/images/projects/habitat.svg",
-    "collection": "Spatial"
-  },
-  {
-    "slug": "echo-web",
-    "name": "Echo Web Experience",
-    "date": "2024-02",
-    "description": "Interactive landing page prototype with scroll-driven storytelling. Filler text and assets until final content is ready.",
-    "thumbnail": "/images/projects/echo.svg",
-    "collection": "Digital"
+    "slug": "cinder-and-bloom",
+    "id": "01",
+    "number": "I",
+    "title": { "before": "", "emphasis": "Cinder", "after": " & Bloom" },
+    "meta": "Animated short · environment design · 2024 — Studio Marrow",
+    "date": "2024-03",
+    "notes": [
+      "Establishing plate for the first sequence of {{Cinder & Bloom}}, a short about a girl who walks through a forest the morning after her town has burned. The piece in the hero is the same painting at full bleed; here it lives in the catalogue, with siblings.",
+      "Painted on a single 11×14 canvas in gouache, then re-worked digitally to extend the canopy upward. The figure is intentionally too small for the trees — a scale joke about grief.",
+      "Short in post-production; premiere TBD."
+    ],
+    "thumbnail": "/images/projects/01-cinder-and-bloom.svg",
+    "layout": "tail",
+    "rowGroup": 6,
+    "parallax": 0.10
   }
 ]
